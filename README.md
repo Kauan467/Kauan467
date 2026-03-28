@@ -1,3 +1,5 @@
+   <img src="https://github.com/user-attachments/assets/472abfc0-72eb-4c1a-b721-754d90c29b00" width="100%"/>
+
 <div align="center">
 
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kauan-felipe-pereira)
