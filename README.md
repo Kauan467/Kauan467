@@ -1,11 +1,11 @@
 <img src="https://github.com/user-attachments/assets/472abfc0-72eb-4c1a-b721-754d90c29b00" width="100%"/>
-<div align="center">
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kauan-felipe-pereira)
-[![Gmail Badge](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kahuan467@gmail.com)
-[![Portfolio Badge](https://img.shields.io/badge/-Portfolio-000?style=for-the-badge&logo=github&logoColor=white)](https://kauan467.github.io)
+
+<p align="center">
+  <a href="https://linkedin.com/in/kauan-felipe-pereira"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:kahuan467@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://kauan467.github.io"><img src="https://img.shields.io/badge/-Portfolio-000?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
 </div>
-
-
 
 ---
 
